@@ -1,0 +1,6 @@
+.config/
+sample_data/
+hindi_indic_chroma/
+backup_pipeline_script.py
+backup_history.py
+.ipynb_checkpoints/
